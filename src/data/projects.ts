@@ -5,12 +5,7 @@ import { Archive, Fingerprint, MessagesSquare, Webhook, Workflow } from 'lucide-
  * `live` = deployed and public, `in-development` = actively being built.
  * To add one: copy an entry, give it a unique slug, and drop a 1440x900 screenshot in /public/projects.
  */
-export type ProjectStatus = 'live' | 'in-development';
-
-export const statusLabel: Record<ProjectStatus, string> = {
-  live: 'Live',
-  'in-development': 'In development',
-};
+type ProjectStatus = 'live' | 'in-development';
 
 export interface Project {
   slug: string;

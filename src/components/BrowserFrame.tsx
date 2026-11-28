@@ -21,12 +21,10 @@ export function BrowserFrame({ project, dark = false, eager = false, className =
   );
 }
 
-/** Live / In development pill. */
-export function StatusBadge({ project, dark = false }: { project: Project; dark?: boolean }) {
+/** Live / In development pill, styled for dark backgrounds. */
+export function StatusBadge({ project }: { project: Project }) {
   const live = project.status === 'live';
-  const tone = live
-    ? dark ? 'border-live/30 bg-live/10 text-[#4ade80]' : 'border-live/25 bg-live/[0.07] text-[#0e8a52]'
-    : dark ? 'border-cyan/30 bg-cyan/10 text-cyan' : 'border-blue/25 bg-blue/[0.06] text-blue';
+  const tone = live ? 'border-live/30 bg-live/10 text-[#4ade80]' : 'border-cyan/30 bg-cyan/10 text-cyan';
   return (
     <span className={`inline-flex items-center gap-2 rounded-full border px-3 py-1 font-mono text-[10.5px] font-medium uppercase tracking-[0.16em] ${tone}`}>
       <span className="relative flex h-1.5 w-1.5">

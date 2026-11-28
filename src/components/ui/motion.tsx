@@ -136,10 +136,10 @@ function Word({ children, progress, range, className = '' }: { children: string;
 }
 
 /** Diamond outline (the logo's shape) with content kept upright inside. */
-export function Diamond({ children, className = '', active = false }: { children?: ReactNode; className?: string; active?: boolean }) {
+export function Diamond({ children, className = '' }: { children?: ReactNode; className?: string }) {
   return (
     <span className={`relative flex shrink-0 items-center justify-center ${className}`}>
-      <span className={`absolute inset-[14%] rotate-45 rounded-[22%] border transition-all duration-500 ${active ? 'border-transparent bg-gradient-brand shadow-[0_8px_24px_-8px_rgb(22_119_255/0.7)]' : 'border-current opacity-40'}`} />
+      <span className="absolute inset-[14%] rotate-45 rounded-[22%] border border-current opacity-40" />
       <span className="relative">{children}</span>
     </span>
   );

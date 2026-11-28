@@ -70,7 +70,7 @@ export default function ProjectPage() {
           <div className="mt-10 grid gap-10 lg:grid-cols-[1fr_auto] lg:items-end">
             <div className="max-w-3xl">
               <motion.div initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6, delay: 0.1, ease }}>
-                <StatusBadge project={project} dark />
+                <StatusBadge project={project} />
               </motion.div>
               <h1 className="mt-6 text-5xl font-bold leading-[1.02] sm:text-7xl">
                 <RevealLines lines={[project.name]} delay={0.15} />

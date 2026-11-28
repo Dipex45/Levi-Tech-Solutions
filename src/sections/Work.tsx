@@ -37,7 +37,7 @@ function CaseCard({ project, index }: { project: Project; index: number }) {
         </Link>
         <div>
           <div className="flex flex-wrap items-center gap-3">
-            <StatusBadge project={project} dark />
+            <StatusBadge project={project} />
             <span className="font-mono text-[11px] uppercase tracking-[0.16em] text-white/45">{project.category} · {project.year}</span>
           </div>
           <h3 className="mt-5 text-3xl font-bold sm:text-[2.6rem]">{project.name}</h3>
